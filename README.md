@@ -1,2 +1,2 @@
 # My First Repository
-This is my first Github Project.
+This is my first Github Project. Hurray!!
